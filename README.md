@@ -39,7 +39,7 @@
  [𝓐ta](https://shuichisaiharaa.atabook.org/) 
  ‎ 
   ‎ 
-   [𝓢page](https://kissofdecay.straw.page/)
+   
 
  </dv>
  <br>
