@@ -79,10 +79,11 @@
 </details>
 <br>
 
-![](https://komarev.com/ghpvc/?username=kissofdecay&color=385236&label=renlings)
+![](https://komarev.com/ghpvc/?username=kissofdecay&color=68757D&label=renlings)
 
 
-<img width="400" height="160" alt="1000019035" src="https://github.com/user-attachments/assets/129fcbd1-efa1-4069-b825-8b63d730c03d" />
+<img width="239" height="60" alt="1000019266" src="https://github.com/user-attachments/assets/a9fb746b-1037-46fb-9585-5cfcba6e4291" />
+
 
 
 
