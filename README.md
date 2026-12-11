@@ -1,23 +1,7 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&letterSpacing=-1px&duration=5300&pause=1000&color=7E9DA1&center=true&multiline=true&separator=%3C&lines=Write+about+you+tonight%3C"You're+the+one")](https://git.io/typing-svg)
 
-<div align="center">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&duration=5600&pause=1000&color=707070&center=true&width=435&lines=I+just+wanna+live+my+whole+life+with+you)](https://git.io/typing-svg)
 
-<img width="150" height="150" alt="1000019084" src="https://github.com/user-attachments/assets/8d53f4d1-7564-42ff-89b4-3afeb2cda3cf" />
-
-<br>
-
-<br>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&letterSpacing=-1px&duration=5300&pause=1000&color=3E74A1&center=true&multiline=true&separator=%3C&lines=I+don't+think+these+words+will+work;%3CThey+make+no+sense)](https://git.io/typing-svg)
-
-<br>
-
-<br>
-
-
-<img width="736" height="325" alt="1000019083" src="https://github.com/user-attachments/assets/e56f05ad-1b3a-4fa0-9eb6-ef46a07f3746" />
-
-
+<br><img width="736" height="1016" alt="1000019264" src="https://github.com/user-attachments/assets/5c89ff89-0e12-4019-a70d-a7693bf2ce11" />
 
 
 
