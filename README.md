@@ -58,6 +58,6 @@
  <details>
   <summary> ♡ </summary>
   
-  ***luv my friends !!　 ⇨ 　Shio, Ren, Aru, Iira, May 　+　 green names***
+  ***luv my friends !!　 ⇨ 　Shio, ren, aru, iira, may 　+　 green names***
 
   
