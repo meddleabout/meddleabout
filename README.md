@@ -21,7 +21,7 @@
 
 <div align="center">
  
- [𝐀𝚝𝚊](https://shuichisaiharaa.atabook.org/) 　　✄　　[𝐒𝚙𝚊𝚐𝚎](https://kissofdecay.straw.page)　　✄　　
+ [𝐀𝚝𝚊](https://shuichisaiharaa.atabook.org/) 　　⟅　　[𝐒𝚙𝚊𝚐𝚎](https://kissofdecay.straw.page)　　⟆　　
  ‎ [𝐏𝚛𝚗𝚜](https://pronouns.cc/@Chrysao)
   ‎ 
    
