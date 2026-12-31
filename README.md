@@ -1,7 +1,8 @@
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&duration=5600&pause=1000&color=707070&center=true&width=435&lines=I+just+wanna+live+my+whole+life+with+you)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&duration=5600&pause=1000&color=e6a667&center=true&width=435&lines=The+look+of+love,+The+rush+of+blood)](https://git.io/typing-svg)
 
-<img width="736" height="551" alt="1000019502" src="https://github.com/user-attachments/assets/b1f9d258-09da-492c-b841-0a3df2a62b31" />
+<img width="736" height="414" alt="1000019561" src="https://github.com/user-attachments/assets/4fea9d63-e4fb-4ad3-a78d-8c5aeb5e1623" />
+
 
 
 
@@ -31,7 +32,10 @@
 ![](https://komarev.com/ghpvc/?username=kissofdecay&color=25323B&label=ᘝ)
 
 
-<img width="404" height="42" alt="1000019503" src="https://github.com/user-attachments/assets/365f647a-a0fc-4548-94f5-5a787885cafe" />
+
+
+
+<img width="640" height="32" alt="1000019569" src="https://github.com/user-attachments/assets/a241e48c-7a1c-4a7e-8913-3b9ad9d56952" />
 
 
 
